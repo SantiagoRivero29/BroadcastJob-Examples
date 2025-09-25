@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">BroadcastJobEX</string>
+    <string name="broadcast_dinamico">Broadcast Dinamico</string>
+    <string name="broadcast_dinamico_modo_avion">Broadcast dinamico: Modo Avion</string>
+</resources>
